@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>PDF Viewer with Top Menu</title>
+    <!-- Font Awesome CDN for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <!-- Top menu bar -->
+    <header class="top-menu">
+        <button id="icon-blocks" title="Toggle Text Chunks">
+            <i class="fa-solid fa-cubes"></i>
+        </button>
+        <button title="Settings">
+            <i class="fa-solid fa-gear"></i>
+        </button>
+        <button title="Info">
+            <i class="fa-solid fa-info-circle"></i>
+        </button>
+    </header>
+
+    <!-- Main container below fixed menu -->
+    <div class="container">
+        <aside id="sidebar">
+            <h2>Extracted Images</h2>
+            <div id="images">
+                <p>No images uploaded yet.</p>
+            </div>
+        </aside>
+        <main>
+            <h1>PDF Chunk Uploader & Viewer</h1>
+            <form id="uploadForm">
+                <input type="file" id="pdfInput" accept="application/pdf" />
+                <button type="submit">Upload PDF</button>
+            </form>
+            <!-- Wrap chunks in a container we can toggle -->
+            <div id="chunks-container">
+                <h2>Text Chunks</h2>
+                <div id="chunks"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

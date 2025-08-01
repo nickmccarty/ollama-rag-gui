@@ -1,0 +1,199 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    font-family: Arial, sans-serif;
+    background: #f3f3f4;
+}
+
+h1, h2 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.container {
+    display: flex;
+    height: 85vh;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+aside#sidebar {
+    width: 280px;
+    border-right: 1px solid #ddd;
+    background: #fafafa;
+    padding: 20px;
+    overflow-y: auto;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+#images {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#images img {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    object-fit: contain;
+}
+
+main {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+#chunks {
+    margin-top: 20px;
+}
+
+.chunk {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 5px;
+    margin-bottom: 16px;
+    padding: 18px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    font-size: 15px;
+    white-space: pre-wrap;
+}
+
+#error {
+    color: #b00020;
+    margin-top: 12px;
+}
+
+/* Existing styles... */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    font-family: Arial, sans-serif;
+    background: #f3f3f4;
+}
+
+/* Top menu bar */
+.top-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 48px;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 16px;
+    z-index: 1000;
+}
+
+.top-menu button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.top-menu button:hover {
+    background-color: #444;
+}
+
+/* Adjust container padding for fixed top menu */
+.container {
+    display: flex;
+    height: calc(85vh - 48px);
+    margin-top: 48px; /* push below menu */
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* Sidebar for images */
+aside#sidebar {
+    width: 280px;
+    border-right: 1px solid #ddd;
+    background: #fafafa;
+    padding: 20px;
+    overflow-y: auto;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+/* Images flex layout */
+#images {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#images img {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    object-fit: contain;
+}
+
+/* Main section */
+main {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+/* Chunks container toggleable */
+#chunks-container {
+    margin-top: 20px;
+}
+
+/* Hidden class to toggle text chunks */
+#chunks-container.hidden {
+    display: none;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+#chunks {
+    margin-top: 12px;
+}
+
+.chunk {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 5px;
+    margin-bottom: 16px;
+    padding: 18px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    font-size: 15px;
+    white-space: pre-wrap;
+}
+
+#error {
+    color: #b00020;
+    margin-top: 12px;
+}
